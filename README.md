@@ -26,6 +26,7 @@ Open-source integrations for Zomato and Swiggy, and servers that connect AI agen
 
 ## Speaking
 
+- **2026** — Grok Bot Meetup, Delhi
 - **2025** — Cursor Delhi
 - **2024** — GDG Dubai, AWS Summit, API Days Global, Flutter Global Summit, GDG Zagreb, GITEX Global, Exito Singapore, Flutter Singapore Q1
 - **2023** — DevFest Singapore, Flutter Fiesta at Google Singapore, FlutterCon Berlin, Cloud Expo Asia
